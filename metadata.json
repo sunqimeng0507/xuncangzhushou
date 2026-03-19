@@ -1,0 +1,5 @@
+{
+  "name": "SCM 物流管理 - 巡仓助手",
+  "description": "在SCM系统中的【物流管理】一级菜单下，新增二级菜单：巡检类型",
+  "requestFramePermissions": []
+}
